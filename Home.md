@@ -6,7 +6,7 @@ App Description
 This is an application which manages finance for a user both individually and in a group. It records all kinds of transactions and the user can set a budget limit for a time period and also for each utility, eg. food, entertainment etc.  
 It can also manage the finance of a group. It splits the money equally spent for the group. It can also split among a selected number of users in the group. The group can also set a group budget. 
 
-**User **
+**User**
 It collects the User’s Name, Age, Location and Vocation. The Budget object stores the budget that the user wishes to set for a period. Amount is the object which stores the monthly or annual incoming money. 
 
 **Account** 
