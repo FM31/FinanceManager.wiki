@@ -1,7 +1,7 @@
 App Description 
 
 ----
-[[{{https://drive.google.com/open?id=1_ksd2hGzJsLmXlSgoQG0DtO5dBQyC7WN|UML}}|UML]]
+[UML](https://drive.google.com/open?id=1_ksd2hGzJsLmXlSgoQG0DtO5dBQyC7WN)
 
 This is an application which manages finance for a user both individually and in a group. It records all kinds of transactions and the user can set a budget limit for a time period and also for each utility, eg. food, entertainment etc.  
 It can also manage the finance of a group. It splits the money equally spent for the group. It can also split among a selected number of users in the group. The group can also set a group budget. 
@@ -12,12 +12,12 @@ It collects the User’s Name, Age, Location and Vocation. The Budget object sto
 **Account** 
 It has the total balance money of the user.  
 
-**Budget **
+**Budget**
 It has budget limit set by the user 
 
-**Group **
+**Group**
 You can also use it for group of people.  You have a list of users in the group. You can also set up a budget for the group. The Amount shows the balance amount for everyone in the group.  
 The split function splits the money spent by someone in the group for something equally among all the users. It can also do splitting among selected users in the group.
 
-**Owe **
+**Owe**
 It shows which person in the group owes how much to another user in the group. 
