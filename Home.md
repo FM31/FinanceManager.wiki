@@ -36,6 +36,11 @@ Personal Page:
 
 ![](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Wireframe%20Images/Personal.png)
 
+**Use Case Diagram**
+
+![](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Finance%20Management%20UCD.pdf)
+
+**DB UML**
 
 
 
