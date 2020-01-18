@@ -26,15 +26,15 @@ It shows which person in the group owes how much to another user in the group.
 
 Login Page:
 
-![](https://github.com/FM31/FinanceManager/blob/master/HTML_CSS/Wireframe%20Images/Login.png)
+![](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Wireframe%20Images/Login.png)
 
 Register Page:
 
-![](https://github.com/FM31/FinanceManager/blob/master/HTML_CSS/Wireframe%20Images/Register.png)
+![](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Wireframe%20Images/Register.png)
 
 Personal Page:
 
-![](https://github.com/FM31/FinanceManager/blob/master/HTML_CSS/Wireframe%20Images/Personal.png)
+![](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Wireframe%20Images/Personal.png)
 
 
 
