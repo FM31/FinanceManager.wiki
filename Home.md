@@ -21,3 +21,5 @@ The split function splits the money spent by someone in the group for something 
 
 **Owe**
 It shows which person in the group owes how much to another user in the group. 
+
+HTML Wireframe
