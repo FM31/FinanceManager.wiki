@@ -34,6 +34,8 @@ Register Page:
 
 Personal Page:
 
+![](https://github.com/FM31/FinanceManager/blob/master/HTML_CSS/Wireframe%20Images/Personal.png)
+
 
 
 
