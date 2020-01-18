@@ -38,9 +38,10 @@ Personal Page:
 
 **Use Case Diagram**
 
-[Use Case Diagram](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Finance%20Management%20UCD.pdf)
+[Use Case Diagram Pdf link](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Finance%20Management%20UCD.pdf)
 
 **DB UML**
-[DB UML](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Finance%20Manager%20DB%20UML.pdf)
+
+[DB UML Pdf link](https://github.com/FM31/FinanceManager/blob/master/Wiki%20Resources/Finance%20Manager%20DB%20UML.pdf)
 
 
