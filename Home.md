@@ -30,4 +30,10 @@ Login Page:
 
 Register Page:
 
+![](https://github.com/FM31/FinanceManager/blob/master/HTML_CSS/Wireframe%20Images/Register.png)
+
+Personal Page:
+
+
+
 
