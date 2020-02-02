@@ -1,1 +1,0 @@
-![React app basic plan](/Users/sandeepamarnath/Desktop/React App basic plan.png)
